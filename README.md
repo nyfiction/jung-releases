@@ -1,5 +1,7 @@
 # Jung
 
+<img src="screenshot.png" alt="Jung's main window" width="1120">
+
 Jung is a drum machine and bass player for jungle, drum & bass and their relatives (funk, fusion, dubstep), as an Audio Unit instrument for Logic Pro. Hold a key and a whole pattern plays, locked to Logic's tempo and bar: four verses, four choruses and four breaks per groove, in 4/4, 3/4, 5/4 and 7/4. Press harder on the key for polyrhythms, push the mod wheel for busier rolls and fills, bend the whole kit with the pitch wheel, and choose the bass line's key and scale with your left hand. Every drum can be a real sample or a synthesized sound, with its own output for mixing; the presets come with acoustic, sampled and synth kits, and you can edit grooves, kits and samples, or import your own recordings.
 
 ## Requirements

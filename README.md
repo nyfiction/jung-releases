@@ -35,3 +35,11 @@ The download includes **Jung - Getting Started.pdf**, a short illustrated guide:
 4. If your music app was open, close it and open it again (or let it rescan its plug-ins). Load **NY > Jung** as an instrument.
 
 The Windows version is new in 1.3.0; the guide shows the Mac version (on Windows read Ctrl for Cmd).
+
+## Licence and trademarks
+
+Jung is free and open source, under the MIT licence: see [LICENSE](LICENSE). The libraries inside keep their own
+licences: see [THIRD-PARTY-LICENCES.txt](THIRD-PARTY-LICENCES.txt).
+
+All product and company names (macOS, Windows, Logic Pro, VST and others) are trademarks of their owners. They are named
+only to say what the software works with; NY isn't affiliated with those companies or endorsed by them.
